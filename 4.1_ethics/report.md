@@ -32,14 +32,14 @@ List primary and secondary stakeholders and their interests.
 
 ## 3) Issues Identified
 - **Legal** (e.g., data protection, discrimination, safety, IP):
-- Potential age discrimination against applicants aged 45+.
-- Possible non-compliance with UK GDPR and automated decision-making rules.
-- BrightHire remains legally responsible for AI-assisted hiring decisions.
+ - Potential age discrimination against applicants aged 45+.
+ - Possible non-compliance with UK GDPR and automated decision-making rules.
+ - BrightHire remains legally responsible for AI-assisted hiring decisions.
  
 - **Ethical** (e.g., fairness, autonomy, accountability, transparency):  
   -Fairness: The AI repeats past hiring biases.
-  Transparency: Applicants may not know how decisions are made.
-  Accountability: Unclear responsibility for unfair outcomes. 
+  -Transparency: Applicants may not know how decisions are made.
+  -Accountability: Unclear responsibility for unfair outcomes. 
 - **Social** (e.g., societal impact, accessibility, digital divide, public trust):  
   - Reduced workforce diversity.
   - Reinforces existing social and employment inequalities.
