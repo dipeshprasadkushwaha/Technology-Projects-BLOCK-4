@@ -65,8 +65,15 @@ Address:
 - Short- and long-term social consequences?
 
 **Your analysis (8–12 bullet points):**
-- 
-- 
+- The Equality Act 2010 provides a clear legal framework by prohibiting discrimination based on age and other protected characteristics in recruitment.
+- UK GDPR requires recruitment systems to be fair, transparent, and subject to appropriate human oversight when automated decision-making is used.
+- BrightHire Ltd. remains legally responsible for hiring decisions even when AI is used to support recruitment.
+- A key trade-off is between recruitment efficiency and ensuring fair treatment of all applicants.
+- Legal compliance alone does not guarantee ethical fairness if the AI continues to disadvantage certain groups.
+- Transparency remains an ethical concern because candidates may not understand how the AI ranks applications.
+- Accountability can become unclear when recruiters rely heavily on automated recommendations.
+- In the short term, older applicants and career changers may miss employment opportunities despite having suitable skills.
+- Biased hiring outcomes can reduce diversity and inclusion within the organisation.
 
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
