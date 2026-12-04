@@ -48,11 +48,13 @@ List primary and secondary stakeholders and their interests.
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
 - **Laws/Regulation:**  
-  - 
+  - Equality Act 2010 (UK): Protects people from discrimination in employment, including discrimination based on age. This is relevant because the AI system appears to rank older applicants lower than others.
+  - UK GDPR and ICO Guidance: Organisations that use AI in recruitment must ensure decisions are fair, transparent, and subject to appropriate human oversight.
 - **Professional codes (ACM/IEEE):**  
-  - 
+  - ACM Code of Ethics: States that computing professionals should avoid harm, act fairly, and prevent discrimination when designing and using technology.
+  - IEEE Ethically Aligned Design: Encourages developers and organisations to build AI systems that are transparent, accountable, and focused on human well-being.
 - **Similar cases / precedents:**  
-  - 
+  - Amazon AI Recruitment Tool (2018): Amazon withdrew an AI hiring system after discovering that it had learned biased hiring patterns from historical data and unfairly favoured some candidates over others.
 - **Academic or news articles:**  
   - 
 
