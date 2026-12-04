@@ -11,15 +11,24 @@
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `Indirect Discrimination at Brighthire Ltd. by AI Hiring System`
-- **One-sentence summary:** Brigthhire Ltd., a software consultancy, introduced an AI system to rate the 
+- **One-sentence summary:** BrightHire Ltd.’s AI hiring tool indirectly favored younger applicants and graduates from certain universities which lead concerns about age discrimination, fairness, and bias in recruitment.
 - **Key context & facts (bullet points):**
-  - 
-  - 
+  - Brighthire Ltd. used AI model to rate the resume of their applicants.
+  - AI was trained using 10 years of historical hiring data.
+  - The history favours applicants from certain universities and candidates aged below 45.
+  - Based on the training AI selected the applicants rejecting the older age and candidates from some universities.
+  - Rejected applicant filed a case of unfair judgement questioning the ethical responsibility, transparency, and fair treatment of all candidates.
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
-- **Primary:** 
-- **Secondary:** 
+- **Primary:**
+- Job Applicants: Fair and transparent recruitment.
+- HR staff: Efficient recruitment, accurate candidate selection, compliance with employment laws, and maintaining trust in the hiring process.
+- Leaders at Brighthire Ltd.:Increased efficiency, reduced recruitment costs, legal compliance, protecting company reputation, and attracting talented employees.
+- **Secondary:**
+- AI technician: Maintaining the credibility of its AI product, customer satisfaction, continued business relationships, and avoiding liability for biased outcomes.
+- Universities and Educational Instituitons: Fair treatment of graduates from all educational backgrounds and equal access to employment opportunities.
+- Society/Public: Learning best practices for responsible AI use and maintaining public confidence in AI-assisted hiring.
 
 ## 3) Issues Identified
 - **Legal** (e.g., data protection, discrimination, safety, IP):  
