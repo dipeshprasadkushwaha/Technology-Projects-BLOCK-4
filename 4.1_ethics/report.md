@@ -11,7 +11,7 @@
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `Indirect Discrimination at Brighthire Ltd. by AI Hiring System`
-- **One-sentence summary:**  
+- **One-sentence summary:** Brigthhire Ltd., a software consultancy, introduced an AI system to rate the 
 - **Key context & facts (bullet points):**
   - 
   - 
