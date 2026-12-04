@@ -10,7 +10,7 @@
   - Scribe & Synthesiser: `Name` → `Dipesh Prasad Kushwaha`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
+- **Case title:** `Indirect Discrimination at Brighthire Ltd. by AI Hiring System`
 - **One-sentence summary:**  
 - **Key context & facts (bullet points):**
   - 
