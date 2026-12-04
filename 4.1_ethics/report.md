@@ -31,12 +31,19 @@ List primary and secondary stakeholders and their interests.
 - Society/Public: Learning best practices for responsible AI use and maintaining public confidence in AI-assisted hiring.
 
 ## 3) Issues Identified
-- **Legal** (e.g., data protection, discrimination, safety, IP):  
-  - 
+- **Legal** (e.g., data protection, discrimination, safety, IP):
+- Potential age discrimination against applicants aged 45+.
+- Possible non-compliance with UK GDPR and automated decision-making rules.
+- BrightHire remains legally responsible for AI-assisted hiring decisions.
+ 
 - **Ethical** (e.g., fairness, autonomy, accountability, transparency):  
-  - 
+  -Fairness: The AI repeats past hiring biases.
+  Transparency: Applicants may not know how decisions are made.
+  Accountability: Unclear responsibility for unfair outcomes. 
 - **Social** (e.g., societal impact, accessibility, digital divide, public trust):  
-  - 
+  - Reduced workforce diversity.
+  - Reinforces existing social and employment inequalities.
+  - Damages public trust in AI-based recruitment systems.
 
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
@@ -62,10 +69,10 @@ Address:
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 —** 
-- **R2 —** 
-- **R3 —** 
-- **R4 —** 
+- **R1 —** Address discrimination: Pause the current model and review recruitment decisions that may have unfairly disadvantaged older applicants.
+- **R2 —** Reduce bias: Retrain the AI using more diverse and representative hiring data.
+- **R3 —** Improve transparency: Clearly inform candidates when AI is used during recruitment and explain how decisions are made.
+- **R4 —** Promote fairness: Introduce skills-based assessments to give career changers and non-traditional candidates a fair opportunity.
 - *(optional)* **R5 —** 
 - *(optional)* **R6 —** 
 
