@@ -80,11 +80,23 @@ Each bullet should name the issue and the action, with brief justification.
 
 ## 7) Implementation Notes (optional, ≤120 words)
 - Risks, mitigations, and any monitoring/assurance you propose.
+- Regular audits and human oversight should be used to reduce bias and ensure fair AI hiring decisions.
 
 ## 8) Team Reflection (≤120 words)
 - What worked in collaboration and where you’d improve.
-
----
+- Our team worked well together by sharing tasks, discussing different perspectives, and combining our research effectively. We could improve by communicating more regularly throughout the project and allocating responsibilities more clearly to ensure better time management and consistency in our analysis.
 
 ### References
+Patrick Brione and Elizabeth Rough (2023). Artificial Intelligence and Employment Law. House of Commons Library. Available at: https://commonslibrary.parliament.uk/research-briefings/cbp-9817/
 
+Information Commissioner's Office (ICO). Automated Decisions Can Streamline the Hiring Process – With the Right Safeguards in Place. Available at: https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/03/automated-decisions-can-streamline-the-hiring-process-with-the-right-safeguards-in-place/
+
+UK Government. Equality Act 2010. Available at: https://www.legislation.gov.uk/ukpga/2010/15/contents
+
+Association for Computing Machinery (ACM). ACM Code of Ethics and Professional Conduct. Available at: https://www.acm.org/code-of-ethics
+
+IEEE. Ethically Aligned Design. Available at: https://ethicsinaction.ieee.org
+
+Reuters (2018). Amazon Scraps Secret AI Recruiting Tool That Showed Bias Against Women. Available at: https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G
+
+Casework. UK AI Hiring Law: UK GDPR and the Equality Act. Available at: https://www.getcasework.com/regulations/uk-gdpr-equality-act
