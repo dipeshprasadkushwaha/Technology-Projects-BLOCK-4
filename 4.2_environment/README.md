@@ -80,8 +80,6 @@ Microsoft should publish more detailed regional information on location-based em
 
 YouTube should adopt carbon-aware scheduling for background tasks such as recommendation-model training, analytics processing and archive management. These workloads are flexible and can be moved to regions or times with cleaner electricity without affecting viewer experience. Google already has the tools to measure regional emissions, so using this information more actively could help reduce the platform's overall environmental impact.
 
-This version reads much more like a student report and should be suitable for a university submission without sounding overly generated. 
-
 
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
