@@ -12,20 +12,32 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+Microsoft Azure has made significant progress in renewable-energy procurement and operational efficiency, but growth in cloud and AI infrastructure has increased overall emissions, particularly Scope 3 emissions associated with construction and supply chains. The most impactful improvement would be the publication of more granular region-level location-based (LB) carbon and water data so customers can make better engineering decisions.
 
----
+YouTube operates on Google's highly efficient data-centre infrastructure, but its global video-streaming workloads still require substantial electricity and supporting infrastructure.The most impactful improvement would be carbon-aware scheduling of non-urgent analytics and data-processing workloads, shifting them to lower-carbon regions and times without affecting user experience. This would reduce electricity-related emissions while preserving service quality.
+
 
 ## 2) Case A — Data‑centre operator: <Operator name>
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
+- Microsoft reported that total emissions remain above its 2020 baseline, driven primarily by growth in Scope 3 emissions from datacentre and AI infrastructure expansion.
 
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
-- Example: "Water reporting / WUE (if published) …" (source)
+- Operational Scope 1 and Scope 2 emissions have decreased relative to Microsoft's 2020 baseline, reflecting procurement of renewable electricity and efficiency improvements.
+
+- Microsoft has contracted a renewable-energy portfolio approaching 20 GW across multiple countries to support cloud operations and reduce dependence on fossil-fuel generation.
+
+- Microsoft reported approximately 5.8 million m³ of water consumed and 10.4 million m³ withdrawn during FY24 operations.
+
+- The company continues pursuing its goal to become water positive by 2030, while acknowledging that datacentre growth creates challenges in reducing water consumption.
+
+- Microsoft provides customer-facing emissions reporting through Azure Carbon Optimization, allowing emissions analysis by subscription, resource group, resource type and geographic location.
+
+
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
-*Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+Location-based (LB) emissions reflect the actual carbon intensity of the electricity grid supplying a datacentre. Market-based (MB) emissions adjust electricity emissions to account for renewable-energy contracts, certificates, and power-purchase agreements.
+
+For engineering decisions, LB emissions are more useful because they reveal the real emissions associated with running workloads in a specific region at a specific time. Two Azure regions with identical workloads can have very different LB emissions depending on grid mix. Microsoft's Azure Carbon Optimization tool provides emissions visibility by location and resource, helping organisations identify higher-carbon workloads and optimise deployment decisions.
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
