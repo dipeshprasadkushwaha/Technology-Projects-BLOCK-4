@@ -40,14 +40,26 @@ Location-based (LB) emissions reflect the actual carbon intensity of the electri
 For engineering decisions, LB emissions are more useful because they reveal the real emissions associated with running workloads in a specific region at a specific time. Two Azure regions with identical workloads can have very different LB emissions depending on grid mix. Microsoft's Azure Carbon Optimization tool provides emissions visibility by location and resource, helping organisations identify higher-carbon workloads and optimise deployment decisions.
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
-*Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
+One of the main challenges facing datacentre operators is balancing performance with environmental impact. Hosting services in regions powered by cleaner electricity can reduce location-based emissions, but moving workloads farther away from users may increase latency and harm performance. As a result, organisations often have to balance sustainability goals against user experience requirements.
 
----
+Water usage is another important issue. Many datacentres use evaporative cooling because it is energy efficient, especially during warm periods. However, this approach can consume large amounts of water. Alternative cooling methods, such as air or refrigerant cooling, usually require less water but often use more electricity. As AI infrastructure grows, concerns around peak-day water demand in water-stressed regions are becoming increasingly important. Microsoft has recognised that reducing water use while expanding datacentre capacity remains a significant challenge.
 
 ## 3) Case B — Digital platform: <Platform name>
 
 ### 3.1 What’s public (policies, metrics)
-*Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
+YouTube is owned by Google and relies on Google's global network of datacentres and cloud infrastructure.
+
+Google has committed to achieving net-zero emissions across its operations and value chain by 2030.
+
+The company reported that greenhouse-gas emissions have increased compared with its 2019 baseline, partly because of expanding AI and datacentre operations.
+
+Google reported achieving 66% carbon-free energy across its global datacentres and offices.
+
+In 2023, Google's datacentres achieved an average PUE of 1.10, compared with an industry average of around 1.58.
+
+Google states that its datacentres are approximately 1.8 times more energy efficient than a typical enterprise datacentre.
+
+Through Google Cloud Carbon Footprint, customers can track both location-based and market-based emissions across regions and services.
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 *Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
