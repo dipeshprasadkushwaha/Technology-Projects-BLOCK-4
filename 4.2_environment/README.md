@@ -47,22 +47,24 @@ Water usage is another important issue. Many datacentres use evaporative cooling
 ## 3) Case B — Digital platform: <Platform name>
 
 ### 3.1 What’s public (policies, metrics)
-YouTube is owned by Google and relies on Google's global network of datacentres and cloud infrastructure.
+- YouTube is owned by Google and relies on Google's global network of datacentres and cloud infrastructure.
 
-Google has committed to achieving net-zero emissions across its operations and value chain by 2030.
+- Google has committed to achieving net-zero emissions across its operations and value chain by 2030.
 
-The company reported that greenhouse-gas emissions have increased compared with its 2019 baseline, partly because of expanding AI and datacentre operations.
+- The company reported that greenhouse-gas emissions have increased compared with its 2019 baseline, partly because of expanding AI and datacentre operations.
 
-Google reported achieving 66% carbon-free energy across its global datacentres and offices.
+- Google reported achieving 66% carbon-free energy across its global datacentres and offices.
 
-In 2023, Google's datacentres achieved an average PUE of 1.10, compared with an industry average of around 1.58.
+- In 2023, Google's datacentres achieved an average PUE of 1.10, compared with an industry average of around 1.58.
 
-Google states that its datacentres are approximately 1.8 times more energy efficient than a typical enterprise datacentre.
+- Google states that its datacentres are approximately 1.8 times more energy efficient than a typical enterprise datacentre.
 
-Through Google Cloud Carbon Footprint, customers can track both location-based and market-based emissions across regions and services.
+- Through Google Cloud Carbon Footprint, customers can track both location-based and market-based emissions across regions and services.
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-*Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+YouTube's main workloads involve storing, processing and streaming video content. Every uploaded video must be converted into multiple resolutions and formats, while recommendation algorithms continuously analyse user activity in the background.
+
+A practical way to reduce emissions would be to schedule non-urgent processes, such as analytics reporting and machine-learning model updates, during periods when electricity grids have lower carbon intensity. Because these tasks do not directly affect viewers, they can be delayed without reducing service quality. According to Google's sustainability guidance, using location-based carbon data to optimise workloads can help reduce emissions while maintaining performance.
 
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
